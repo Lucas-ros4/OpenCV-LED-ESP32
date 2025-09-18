@@ -2,6 +2,7 @@
 
 Projeto que utiliza **OpenCV** e **ESP32** para detectar rostos através de uma câmera e acender LEDs correspondentes.  
 O objetivo é criar uma interface simples entre visão computacional no computador e controle físico via ESP32.
+
 https://github.com/user-attachments/assets/acd8bec6-d756-4d59-a1f3-9183d885530e
 ---
 
